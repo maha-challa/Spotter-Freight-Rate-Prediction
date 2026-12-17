@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Employer-provided datasets & proprietary assessment documents
+# (Excluded by default so proprietary data is not published publicly without permission)
+original_assessment/
+data/*.csv
+validation_predictions.csv
+submission_bundle/
+models/*.joblib
+
+# Temporary / local logs
+*.log
+*.tmp

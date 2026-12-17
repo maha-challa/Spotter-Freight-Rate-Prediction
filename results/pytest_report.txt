@@ -1,0 +1,14 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Mahalakshmi\Downloads\Spotter-Freight-Rate-Prediction\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Mahalakshmi\Downloads\Spotter-Freight-Rate-Prediction
+collecting ... collected 6 items
+
+tests/test_pipeline.py::test_input_datasets_present_and_valid PASSED     [ 16%]
+tests/test_pipeline.py::test_negative_weight_and_missing_imputation_leakage_free PASSED [ 33%]
+tests/test_pipeline.py::test_feature_builder_excludes_leakage_and_matches_columns PASSED [ 50%]
+tests/test_pipeline.py::test_chronological_splits_have_no_future_leakage PASSED [ 66%]
+tests/test_pipeline.py::test_final_validation_predictions_structure_and_ids PASSED [ 83%]
+tests/test_pipeline.py::test_december_predictions_and_original_preserved PASSED [100%]
+
+============================== 6 passed in 2.11s ==============================

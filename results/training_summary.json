@@ -1,0 +1,167 @@
+{
+  "total_development_rows": 48000,
+  "eligible_clean_target_rows_for_final_fit": 47417,
+  "excluded_extreme_corrupted_target_rows": 583,
+  "primary_holdout_split": {
+    "train_range": "2025-01-01 to 2025-08-31",
+    "train_rows": 38477,
+    "holdout_range": "2025-09-01 to 2025-10-31",
+    "holdout_rows": 9523
+  },
+  "best_full_model": "Random_Forest",
+  "best_lgb_params": {
+    "n_estimators": 550,
+    "learning_rate": 0.03,
+    "num_leaves": 23,
+    "min_child_samples": 30,
+    "subsample": 0.9,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.5,
+    "reg_lambda": 1.0
+  },
+  "best_xgb_params": {
+    "n_estimators": 400,
+    "learning_rate": 0.04,
+    "max_depth": 5,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 15,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.0
+  },
+  "best_december_model": "Reduced_LightGBM",
+  "holdout_comparison": [
+    {
+      "model": "Random_Forest",
+      "train_mae": 77.58,
+      "train_rmse": 577.1,
+      "mae": 118.52,
+      "rmse": 637.22,
+      "mape_pct": 5.187,
+      "r2": 0.8256,
+      "fit_seconds": 20.59
+    },
+    {
+      "model": "XGBoost_Tuned",
+      "train_mae": 81.46,
+      "train_rmse": 576.24,
+      "mae": 124.06,
+      "rmse": 638.35,
+      "mape_pct": 5.328,
+      "r2": 0.825,
+      "fit_seconds": 5.91
+    },
+    {
+      "model": "XGBoost",
+      "train_mae": 79.7,
+      "train_rmse": 573.7,
+      "mae": 124.17,
+      "rmse": 638.55,
+      "mape_pct": 5.337,
+      "r2": 0.8249,
+      "fit_seconds": 7.66
+    },
+    {
+      "model": "LightGBM",
+      "train_mae": 80.89,
+      "train_rmse": 574.83,
+      "mae": 124.91,
+      "rmse": 638.59,
+      "mape_pct": 5.343,
+      "r2": 0.8249,
+      "fit_seconds": 7.34
+    },
+    {
+      "model": "HistGradientBoosting",
+      "train_mae": 81.32,
+      "train_rmse": 576.41,
+      "mae": 124.96,
+      "rmse": 638.83,
+      "mape_pct": 5.345,
+      "r2": 0.8248,
+      "fit_seconds": 18.41
+    },
+    {
+      "model": "LightGBM_Tuned",
+      "train_mae": 81.61,
+      "train_rmse": 576.22,
+      "mae": 125.15,
+      "rmse": 638.87,
+      "mape_pct": 5.345,
+      "r2": 0.8247,
+      "fit_seconds": 7.83
+    },
+    {
+      "model": "Ridge_Regression",
+      "train_mae": 96.54,
+      "train_rmse": 581.23,
+      "mae": 146.21,
+      "rmse": 644.8,
+      "mape_pct": 6.29,
+      "r2": 0.8215,
+      "fit_seconds": 0.65
+    },
+    {
+      "model": "Baseline_Equip_Median_RPM",
+      "train_mae": 233.61,
+      "train_rmse": 635.63,
+      "mae": 229.1,
+      "rmse": 670.66,
+      "mape_pct": 10.487,
+      "r2": 0.8069,
+      "fit_seconds": 0.23
+    }
+  ],
+  "december_model_validation": [
+    {
+      "model": "Reduced_LightGBM",
+      "holdout_mae": 122.53,
+      "holdout_rmse": 638.57,
+      "holdout_mape_pct": 5.231,
+      "holdout_r2": 0.8249,
+      "short_dry_van_mae": 52.11,
+      "short_dry_van_mape_pct": 5.408
+    },
+    {
+      "model": "Reduced_XGBoost",
+      "holdout_mae": 123.41,
+      "holdout_rmse": 638.2,
+      "holdout_mape_pct": 5.3,
+      "holdout_r2": 0.8251,
+      "short_dry_van_mae": 53.56,
+      "short_dry_van_mape_pct": 5.593
+    },
+    {
+      "model": "Reduced_Ridge",
+      "holdout_mae": 174.08,
+      "holdout_rmse": 655.75,
+      "holdout_mape_pct": 7.193,
+      "holdout_r2": 0.8154,
+      "short_dry_van_mae": 65.6,
+      "short_dry_van_mape_pct": 7.032
+    }
+  ],
+  "quote_signal_ablation_aug": [
+    {
+      "fold": "cv_fold_3_aug",
+      "include_quote_signal": false,
+      "mae": 86.55,
+      "rmse": 615.09,
+      "mape_pct": 4.013,
+      "r2": 0.8261,
+      "n_samples": 4759,
+      "near_zero_targets": 0
+    },
+    {
+      "fold": "cv_fold_3_aug",
+      "include_quote_signal": true,
+      "mae": 154.84,
+      "rmse": 627.58,
+      "mape_pct": 7.352,
+      "r2": 0.8189,
+      "n_samples": 4759,
+      "near_zero_targets": 0
+    }
+  ]
+}

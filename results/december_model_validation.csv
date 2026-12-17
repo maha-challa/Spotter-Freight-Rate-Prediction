@@ -1,0 +1,4 @@
+model,holdout_mae,holdout_rmse,holdout_mape_pct,holdout_r2,short_dry_van_mae,short_dry_van_mape_pct
+Reduced_LightGBM,122.53,638.57,5.231,0.8249,52.11,5.408
+Reduced_XGBoost,123.41,638.2,5.3,0.8251,53.56,5.593
+Reduced_Ridge,174.08,655.75,7.193,0.8154,65.6,7.032

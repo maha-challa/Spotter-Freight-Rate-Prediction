@@ -1,0 +1,20 @@
+{
+  "validation_predictions": {
+    "path": "C:\\Users\\Mahalakshmi\\Downloads\\Spotter-Freight-Rate-Prediction\\validation_predictions.csv",
+    "rows": 12000,
+    "min": 185.79,
+    "p25": 1216.35,
+    "median": 1938.13,
+    "mean": 2247.47,
+    "p75": 3198.04,
+    "max": 6593.3
+  },
+  "december_predictions": {
+    "path": "C:\\Users\\Mahalakshmi\\Downloads\\Spotter-Freight-Rate-Prediction\\data\\december_chart_inputs.csv",
+    "rows": 31,
+    "min": 788.9,
+    "median": 798.25,
+    "mean": 798.21,
+    "max": 807.75
+  }
+}

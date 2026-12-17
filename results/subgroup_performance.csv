@@ -1,0 +1,10 @@
+group_type,group,mae,rmse,mape_pct,r2,n_samples,near_zero_targets
+equip_clean,Dry Van,114.94,658.71,4.84,0.7999,5360,0
+equip_clean,Flatbed,115.79,511.18,5.655,0.8863,1770,0
+equip_clean,Reefer,128.54,671.38,5.621,0.829,2393,0
+distance_band,Short (<400 mi),41.2,193.28,5.966,0.531,1404,0
+distance_band,Medium (400-1000 mi),78.0,359.92,5.348,0.4884,3658,0
+distance_band,Long (1000-1800 mi),153.05,814.61,4.907,0.2628,2480,0
+distance_band,Ultra-Long (>1800 mi),204.91,924.95,4.69,0.3422,1981,0
+month,2025-09,111.51,619.27,4.59,0.8347,4670,0
+month,2025-10,125.26,654.04,5.762,0.8169,4853,0

@@ -1,0 +1,381 @@
+{
+  "shapes": {
+    "train_test": [
+      48000,
+      14
+    ],
+    "validation": [
+      12000,
+      13
+    ],
+    "template": [
+      12000,
+      2
+    ],
+    "december_inputs": [
+      31,
+      7
+    ]
+  },
+  "date_ranges": {
+    "train_test_min": "2025-01-01",
+    "train_test_max": "2025-10-31",
+    "train_test_unique_days": 304,
+    "validation_min": "2025-11-01",
+    "validation_max": "2025-12-31",
+    "validation_unique_days": 61
+  },
+  "target_stats": {
+    "min": 57.22,
+    "p01": 327.17,
+    "p25": 1251.55,
+    "median": 2030.76,
+    "mean": 2373.98,
+    "p75": 3330.75,
+    "p99": 5972.83,
+    "max": 25533.0,
+    "std": 1486.49,
+    "skew": 1.9024,
+    "iqr_outliers_count": 260
+  },
+  "haversine_vs_distance_ratio": {
+    "corr": 0.9995,
+    "ratio_mean": 1.1947,
+    "ratio_std": 0.1435,
+    "ratio_min": 1.0581,
+    "ratio_max": 9.635
+  },
+  "geography_and_routes": {
+    "train_unique_pickups": 64,
+    "train_unique_deliveries": 64,
+    "val_unseen_pickups": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "val_unseen_deliveries": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "train_unique_routes": 4014,
+    "val_unique_routes": 4214,
+    "val_unseen_routes_count": 736,
+    "lexington_to_fort_wayne_train_rows": 32,
+    "lexington_to_fort_wayne_val_rows": 12,
+    "pickup_coord_max_std": {
+      "pickup_lat": 0.0,
+      "pickup_lon": 0.0
+    },
+    "delivery_coord_max_std": {
+      "delivery_lat": 0.0,
+      "delivery_lon": 0.0
+    }
+  },
+  "leakage_investigation": {
+    "corr_matrix": {
+      "distance": {
+        "distance": 1.0,
+        "weight": 0.0025,
+        "market_index": -0.0022,
+        "quote_signal": -0.0572,
+        "pickup_lat": -0.0777,
+        "pickup_lon": -0.2734,
+        "delivery_lat": -0.0806,
+        "delivery_lon": -0.2757,
+        "posted_rate": 0.9085,
+        "rate_per_mile": -0.3346
+      },
+      "weight": {
+        "distance": 0.0025,
+        "weight": 1.0,
+        "market_index": -0.0013,
+        "quote_signal": 0.0082,
+        "pickup_lat": 0.0019,
+        "pickup_lon": 0.0066,
+        "delivery_lat": -0.0042,
+        "delivery_lon": -0.0011,
+        "posted_rate": 0.0348,
+        "rate_per_mile": 0.0745
+      },
+      "market_index": {
+        "distance": -0.0022,
+        "weight": -0.0013,
+        "market_index": 1.0,
+        "quote_signal": -0.0678,
+        "pickup_lat": -0.0017,
+        "pickup_lon": 0.0014,
+        "delivery_lat": -0.0026,
+        "delivery_lon": -0.0085,
+        "posted_rate": 0.0342,
+        "rate_per_mile": 0.0835
+      },
+      "quote_signal": {
+        "distance": -0.0572,
+        "weight": 0.0082,
+        "market_index": -0.0678,
+        "quote_signal": 1.0,
+        "pickup_lat": -0.0042,
+        "pickup_lon": 0.0137,
+        "delivery_lat": -0.0027,
+        "delivery_lon": 0.0114,
+        "posted_rate": -0.0399,
+        "rate_per_mile": 0.0493
+      },
+      "pickup_lat": {
+        "distance": -0.0777,
+        "weight": 0.0019,
+        "market_index": -0.0017,
+        "quote_signal": -0.0042,
+        "pickup_lat": 1.0,
+        "pickup_lon": 0.5592,
+        "delivery_lat": -0.0083,
+        "delivery_lon": -0.0061,
+        "posted_rate": -0.0909,
+        "rate_per_mile": -0.0326
+      },
+      "pickup_lon": {
+        "distance": -0.2734,
+        "weight": 0.0066,
+        "market_index": 0.0014,
+        "quote_signal": 0.0137,
+        "pickup_lat": 0.5592,
+        "pickup_lon": 1.0,
+        "delivery_lat": -0.0086,
+        "delivery_lon": -0.0122,
+        "posted_rate": -0.2551,
+        "rate_per_mile": 0.055
+      },
+      "delivery_lat": {
+        "distance": -0.0806,
+        "weight": -0.0042,
+        "market_index": -0.0026,
+        "quote_signal": -0.0027,
+        "pickup_lat": -0.0083,
+        "pickup_lon": -0.0086,
+        "delivery_lat": 1.0,
+        "delivery_lon": 0.5571,
+        "posted_rate": -0.092,
+        "rate_per_mile": -0.0305
+      },
+      "delivery_lon": {
+        "distance": -0.2757,
+        "weight": -0.0011,
+        "market_index": -0.0085,
+        "quote_signal": 0.0114,
+        "pickup_lat": -0.0061,
+        "pickup_lon": -0.0122,
+        "delivery_lat": 0.5571,
+        "delivery_lon": 1.0,
+        "posted_rate": -0.2571,
+        "rate_per_mile": 0.0547
+      },
+      "posted_rate": {
+        "distance": 0.9085,
+        "weight": 0.0348,
+        "market_index": 0.0342,
+        "quote_signal": -0.0399,
+        "pickup_lat": -0.0909,
+        "pickup_lon": -0.2551,
+        "delivery_lat": -0.092,
+        "delivery_lon": -0.2571,
+        "posted_rate": 1.0,
+        "rate_per_mile": 0.0031
+      },
+      "rate_per_mile": {
+        "distance": -0.3346,
+        "weight": 0.0745,
+        "market_index": 0.0835,
+        "quote_signal": 0.0493,
+        "pickup_lat": -0.0326,
+        "pickup_lon": 0.055,
+        "delivery_lat": -0.0305,
+        "delivery_lon": 0.0547,
+        "posted_rate": 0.0031,
+        "rate_per_mile": 1.0
+      }
+    },
+    "quote_signal_corr_with_posted_rate": -0.0399,
+    "quote_signal_corr_with_rate_per_mile": 0.0493,
+    "quote_signal_minus_rpm_mean": -0.1529,
+    "quote_signal_minus_rpm_std": 0.6396,
+    "market_index_corr_with_posted_rate": 0.0342,
+    "market_index_corr_with_rate_per_mile": 0.0835,
+    "market_index_within_day_std_mean": 0.0249,
+    "market_index_overall_std": 0.1681,
+    "load_id_corr_with_date": 1.0,
+    "load_id_corr_with_posted_rate": 0.0246
+  },
+  "data_quality_issues": [
+    {
+      "dataset": "train_test",
+      "check": "duplicate_records",
+      "exact_row_duplicates": 0,
+      "non_id_feature_duplicates": 0,
+      "load_id_duplicates": 0
+    },
+    {
+      "dataset": "train_test",
+      "check": "distance <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "train_test",
+      "check": "weight <= 0",
+      "count": 292,
+      "pct": 0.6083
+    },
+    {
+      "dataset": "train_test",
+      "check": "weight > 80,000 lb (unusual truckload)",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "train_test",
+      "check": "weight < 1,000 lb (unusually light)",
+      "count": 292,
+      "pct": 0.6083
+    },
+    {
+      "dataset": "train_test",
+      "check": "market_index <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "train_test",
+      "check": "quote_signal <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "train_test",
+      "check": "posted_rate <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "train_test",
+      "check": "pickup_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 64,
+      "unique_case_normalized": 64,
+      "unique_values": "64 values"
+    },
+    {
+      "dataset": "train_test",
+      "check": "delivery_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 64,
+      "unique_case_normalized": 64,
+      "unique_values": "64 values"
+    },
+    {
+      "dataset": "train_test",
+      "check": "equipment_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 3,
+      "unique_case_normalized": 3,
+      "unique_values": [
+        "Dry Van",
+        "Flatbed",
+        "Reefer"
+      ]
+    },
+    {
+      "dataset": "train_test",
+      "check": "coordinate_bounds",
+      "lat_outside_us": 0,
+      "lon_outside_us": 0
+    },
+    {
+      "dataset": "validation",
+      "check": "duplicate_records",
+      "exact_row_duplicates": 0,
+      "non_id_feature_duplicates": 0,
+      "load_id_duplicates": 0
+    },
+    {
+      "dataset": "validation",
+      "check": "distance <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "validation",
+      "check": "weight <= 0",
+      "count": 145,
+      "pct": 1.2083
+    },
+    {
+      "dataset": "validation",
+      "check": "weight > 80,000 lb (unusual truckload)",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "validation",
+      "check": "weight < 1,000 lb (unusually light)",
+      "count": 145,
+      "pct": 1.2083
+    },
+    {
+      "dataset": "validation",
+      "check": "market_index <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "validation",
+      "check": "quote_signal <= 0",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "dataset": "validation",
+      "check": "pickup_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 72,
+      "unique_case_normalized": 72,
+      "unique_values": "72 values"
+    },
+    {
+      "dataset": "validation",
+      "check": "delivery_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 72,
+      "unique_case_normalized": 72,
+      "unique_values": "72 values"
+    },
+    {
+      "dataset": "validation",
+      "check": "equipment_string_consistency",
+      "leading_trailing_whitespace": 0,
+      "unique_raw": 3,
+      "unique_case_normalized": 3,
+      "unique_values": [
+        "Dry Van",
+        "Flatbed",
+        "Reefer"
+      ]
+    },
+    {
+      "dataset": "validation",
+      "check": "coordinate_bounds",
+      "lat_outside_us": 0,
+      "lon_outside_us": 0
+    }
+  ]
+}

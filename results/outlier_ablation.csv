@@ -1,0 +1,7 @@
+model,exclude_extreme_train_outliers,mae,rmse,mape_pct,r2,n_samples,near_zero_targets
+Random_Forest,True,118.52,637.22,5.187,0.8256,9523,0
+Random_Forest,False,124.18,636.81,5.473,0.8259,9523,0
+XGBoost_Tuned,True,122.66,637.91,5.261,0.8253,9523,0
+XGBoost_Tuned,False,132.42,638.09,5.874,0.8252,9523,0
+LightGBM,True,124.91,638.59,5.343,0.8249,9523,0
+LightGBM,False,138.72,640.32,6.102,0.8239,9523,0
